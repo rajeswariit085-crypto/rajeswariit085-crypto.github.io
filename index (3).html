@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rajeswari P – Full Stack Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--surface:#fff;--ink:#12182b;--muted:#566079;--line:#d8deeb;--accent:#2b45f5;--accent-ink:#fff;--mint:#12906a;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1220;--surface:#171c30;--ink:#eef1fa;--muted:#a0a9c4;--line:#2a3252;--accent:#7f92ff;--accent-ink:#0e1220;--mint:#4fd1a5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1220;--surface:#171c30;--ink:#eef1fa;--muted:#a0a9c4;--line:#2a3252;--accent:#7f92ff;--accent-ink:#0e1220;--mint:#4fd1a5;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font:800 20px "Bricolage Grotesque",sans-serif;text-decoration:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}
+section{padding:84px 0 0}
+h2{font-size:clamp(30px,4.4vw,44px);font-weight:800;letter-spacing:-.02em;margin-bottom:28px}
+.hero{padding-top:64px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(46px,8vw,92px);font-weight:800;letter-spacing:-.035em}
+.role{font:500 clamp(19px,2.4vw,24px)/1.35 "Bricolage Grotesque",sans-serif;color:var(--accent);margin:18px 0 14px}
+.lede{max-width:52ch;color:var(--muted);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:26px;font-size:15px;color:var(--muted)}
+/* browser demo */
+.win{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(20,30,80,.45)}
+.bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.bar span{margin-left:8px;background:var(--bg);padding:2px 12px;border-radius:999px;flex:1}
+.tabs{display:flex;gap:6px;padding:12px 14px 0}
+.tabs button{font:600 13px "IBM Plex Sans",sans-serif;padding:7px 13px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.panel{padding:16px 14px 18px;min-height:238px}
+.panel h3{font-size:18px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;font-size:14.5px}
+.tag{color:var(--mint);font-weight:600;white-space:nowrap}
+.cap{padding:0 14px 14px;font-size:13px;color:var(--muted)}
+/* about + skills */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.two p{margin:0 0 16px;max-width:60ch}
+.skills dl{margin:0}
+.skills div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.skills div:last-child{border-bottom:1px solid var(--line)}
+.skills dt{font-weight:600}.skills dd{margin:0;color:var(--muted)}
+/* experience */
+.xp{border-left:2px solid var(--accent);margin-left:6px}
+.xp article{padding:0 0 30px 28px;position:relative}
+.xp article::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.xp h3{font-size:23px}.xp .sub{color:var(--mint);font-weight:600;margin:4px 0 8px}
+.xp p{margin:0;max-width:68ch;color:var(--muted)}
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;grid-column:span 3}
+.card.big{grid-column:span 6;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.card h3{font-size:26px;margin-bottom:10px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.card ul{margin:0;padding-left:20px}.card li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+.chips li{margin:0;font-size:13.5px;font-weight:500;padding:3px 11px;border:1px solid var(--line);border-radius:999px;background:var(--bg)}
+/* education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.edu h3{font-size:21px;margin-bottom:4px}
+.edu .it{margin-bottom:22px;color:var(--muted)}
+.edu .it b{color:var(--ink);font-weight:600}
+.certs{list-style:none;margin:0;padding:0}
+.certs li{padding:11px 0;border-top:1px solid var(--line)}.certs li:last-child{border-bottom:1px solid var(--line)}
+.certs span{color:var(--muted)}
+/* contact */
+.contact{margin-top:84px;background:var(--ink);color:var(--bg);padding:72px 0 56px}
+.contact h2{font-size:clamp(34px,6vw,64px);max-width:16ch}
+.contact p{max-width:52ch;opacity:.8;margin:0 0 28px}
+.contact .btn{border-color:var(--bg)}
+.contact .btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.contact .links{display:flex;gap:12px;flex-wrap:wrap}
+footer{margin-top:44px;font-size:14px;opacity:.65}
+@media (max-width:860px){
+.hero,.two,.edu,.card.big{grid-template-columns:1fr}.hero{gap:36px}.card{grid-column:span 6}.two,.edu{gap:36px}
+.nav ul{gap:14px;font-size:14px}.nav li:nth-child(n+4){display:none}.skills div{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:no-preference){.hero h1,.role,.lede,.btns,.win{animation:in .7s both}.role{animation-delay:.08s}.lede{animation-delay:.14s}.btns{animation-delay:.2s}.win{animation-delay:.25s}}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#top">Rajeswari P</a>
+<nav aria-label="Main"><ul>
+<li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Rajeswari P</h1>
+<p class="role">Full stack web developer</p>
+<p class="lede">I build responsive, database-backed web apps with Laravel, PHP and MySQL, with role-based access and clean interfaces. IT graduate, open to entry-level developer roles.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="meta"><span>Krishnagiri, Tamil Nadu</span><span>B.Tech IT, 2026</span><span>Tamil · English · Telugu</span></div>
+</div>
+<div class="win" aria-label="Interactive preview of a role-based placement portal">
+<div class="bar"><i></i><i></i><i></i><span>placement-portal / dashboard</span></div>
+<div class="tabs" role="tablist" aria-label="Choose a role">
+<button role="tab" aria-selected="true" data-r="student">Student</button>
+<button role="tab" aria-selected="false" data-r="officer">Placement officer</button>
+<button role="tab" aria-selected="false" data-r="recruiter">Recruiter</button>
+</div>
+<div class="panel" id="panel" role="tabpanel"></div>
+<div class="cap">Each role sees a different dashboard, as in my Smart Placement Portal.</div>
+</div>
+</div>
+
+<section id="about"><div class="wrap two">
+<div><h2>About</h2></div>
+<div>
+<p>I’m a B.Tech Information Technology graduate (CGPA 8.5) who enjoys turning a real need into a working web application, from the database schema to the page someone clicks through.</p>
+<p>Through three web development internships and several Laravel projects, I’ve built CRUD workflows, role-based authentication, search and filtering, and responsive layouts that work on desktop and mobile.</p>
+<p>I’m looking for an entry-level Software Developer, Full Stack Developer or Web Developer role.</p>
+</div></div></section>
+
+<section id="skills"><div class="wrap skills">
+<h2>Skills</h2>
+<dl>
+<div><dt>Frontend</dt><dd>HTML5, CSS3, JavaScript, React.js, Bootstrap</dd></div>
+<div><dt>Backend</dt><dd>PHP, Laravel, Python, Flask, REST APIs</dd></div>
+<div><dt>Database</dt><dd>MySQL, SQL queries, Firebase</dd></div>
+<div><dt>Programming</dt><dd>Java, Python, JavaScript</dd></div>
+<div><dt>Tools</dt><dd>Git, GitHub, VS Code, XAMPP, Antigravity</dd></div>
+<div><dt>Working style</dt><dd>Communication, teamwork, problem solving, adaptability, time management</dd></div>
+</dl></div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="xp">
+<article><h3>Livewire</h3><div class="sub">Web Development Intern</div>
+<p>Built responsive pages with HTML, CSS, Bootstrap and JavaScript. Built and improved an online booking system with simpler booking steps and navigation, and refined UI/UX and layouts.</p></article>
+<article><h3>Spyders Academy</h3><div class="sub">Web Development Intern</div>
+<p>Created user-friendly interfaces and reusable UI components, and improved responsive design and frontend behavior across desktop and mobile.</p></article>
+<article><h3>Friendzion Technology</h3><div class="sub">Web Development Intern</div>
+<p>Developed a placement portal for students, placement officers and recruiters, with job listings, eligibility tracking, applications, search and filtering. Connected it to MySQL and styled it with Bootstrap.</p></article>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="proj">
+<article class="card big">
+<div><h3>Smart Placement Portal</h3>
+<p>A campus placement platform that brings students, placement officers and recruiters into one responsive system.</p>
+<ul class="chips"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>JavaScript</li></ul></div>
+<ul><li>Job listings and eligibility tracking</li><li>Applications, search and filtering</li><li>MySQL-backed data with a responsive Bootstrap interface</li></ul>
+</article>
+<article class="card">
+<h3>Online Examination System</h3>
+<p>A role-based exam platform for students, faculty and admins.</p>
+<ul><li>Exam creation and MCQ management</li><li>Timer with auto-submit</li><li>Result generation, search and filtering</li></ul>
+<ul class="chips"><li>Laravel 11</li><li>PHP</li><li>MySQL</li><li>Bootstrap</li></ul>
+</article>
+<article class="card">
+<h3>Cyberbullying Detection System</h3>
+<p>A machine learning system that detects and classifies cyberbullying in text.</p>
+<ul><li>NLP preprocessing and classification</li><li>Transfer learning with BERT to improve detection performance</li></ul>
+<ul class="chips"><li>Python</li><li>Machine Learning</li><li>NLP</li><li>BERT</li></ul>
+</article>
+</div></div></section>
+
+<section id="education"><div class="wrap edu">
+<div><h2>Education</h2>
+<div class="it"><h3>B.Tech, Information Technology</h3><b>Salem College of Engineering and Technology</b><br>2022 – 2026 · CGPA 8.5 / 10</div>
+<div class="it"><h3>Higher Secondary (12th)</h3><b>St. Ann’s Girls Hr. Sec. School</b><br>2021 – 2022 · 92%</div>
+<div class="it"><h3>Secondary (10th)</h3><b>St. Ann’s Girls Hr. Sec. School</b><br>2019 – 2020 · 84%</div></div>
+<div><h2>Certifications</h2>
+<ul class="certs">
+<li>Fundamentals of Java <span>– Tech Max</span></li>
+<li>Frontend Development <span>– Spyders Academy</span></li>
+<li>Core Java <span>– Q Spiders</span></li>
+<li>SQL <span>– Q Spiders</span></li>
+<li>Cloud Computing <span>– Oracle</span></li>
+<li>Data Science using Python <span>– NPTEL</span></li>
+</ul></div></div></section>
+</main>
+
+<div class="contact" id="contact"><div class="wrap">
+<h2>Let’s build something together</h2>
+<p>I’m available for entry-level full stack and web developer roles. Email is the fastest way to reach me.</p>
+<div class="links">
+<a class="btn main" href="mailto:rajeswariperiyasamy41@gmail.com">rajeswariperiyasamy41@gmail.com</a>
+<a class="btn" href="tel:+918667658794">+91 86676 58794</a>
+<a class="btn" href="https://linkedin.com/in/rajeswari-it" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<footer>© 2026 Rajeswari P · Krishnagiri, Tamil Nadu</footer>
+</div></div>
+
+<script>
+const D={
+student:{t:"Open jobs for you",r:[["Software Developer Intern","Eligible"],["Web Developer","Eligible"],["Data Analyst","CGPA 7.5+ needed"]]},
+officer:{t:"Applications to review",r:[["Web Developer · 12 applicants","Shortlist"],["Software Developer Intern · 8 applicants","Review"],["Add a new job listing","Create"]]},
+recruiter:{t:"Your job postings",r:[["Full Stack Developer","Open"],["Backend Developer","Open"],["Search and filter candidates","Browse"]]}};
+const p=document.getElementById("panel");
+function show(k){const d=D[k];p.innerHTML="<h3></h3>";p.firstChild.textContent=d.t;
+d.r.forEach(x=>{const r=document.createElement("div");r.className="row";const a=document.createElement("span");a.textContent=x[0];const b=document.createElement("span");b.className="tag";b.textContent=x[1];r.append(a,b);p.append(r)})}
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));show(b.dataset.r)}));
+show("student");
+</script>
+</body>
+</html>
